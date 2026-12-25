@@ -43,6 +43,7 @@
         <li><strong>E-Mail-Adresse und Vorname:</strong> Für dein Benutzerkonto und die Synchronisation deiner Daten über mehrere Geräte.</li>
         <li><strong>Fächer, Noten, Lernziele, Halbjahre und Kalender-Einträge:</strong> Die von dir eingegebenen Inhalte werden in einer Cloud-Datenbank (Firebase Firestore) gespeichert, um sie geräteübergreifend verfügbar zu machen.</li>
         <li><strong>App-Einstellungen:</strong> z. B. Abitur-Modus und Gesamtziel – lokal auf deinem Gerät (Hive) und im Konto, damit sie nach einer Neuinstallation wiederhergestellt werden.</li>
+        <li><strong>Stundenplan:</strong> Wenn du einen Stundenplan-Anbieter verbindest (WebUntis – auch per Schul-Login/IServ –, VpMobil24/Indiware, Sdui oder Schulmanager), werden deine Anmeldedaten ausschließlich verschlüsselt auf deinem Gerät gespeichert und nur direkt an den jeweiligen Anbieter übermittelt – nie an unseren Server. Trägst du deinen Stundenplan selbst ein oder teilst ihn mit deiner Klasse, werden Fächer, Zeiten und Räume (ohne Lehrernamen) gespeichert. Mehr dazu in Abschnitt 4.</li>
         <li><strong>Nutzungsstatistik:</strong> Zu deinem Konto speichern wir, an welchen Tagen du die App geöffnet hast, ob du iOS oder Android nutzt und welche App-Version installiert ist. Daraus erstellen wir nur zusammengefasste Statistiken (z. B. aktive Nutzer pro Tag) – keine Auswertung einzelner Personen, keine Weitergabe, keine Werbung. Rechtsgrundlage: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</li>
         <li><strong>Firebase Analytics (nur mit Einwilligung):</strong> Welche Funktionen genutzt werden (z. B. Statistik geöffnet, Note eingetragen, Werbung angesehen), mit einer pseudonymen App-Instanz-ID und Geräteinformationen. Ohne Einwilligung ist die Erfassung ausgeschaltet. Android: Einwilligungs-Fenster bzw. Schalter in den Einstellungen; iOS: Apple-Dialog „App-Tracking-Transparenz“. Rechtsgrundlage: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG). Löschung spätestens nach 14 Monaten.</li>
         <li><strong>Absturzberichte (Firebase Crashlytics):</strong> Gerätemodell, Betriebssystem, App-Version und technischer Zustand beim Absturz – ohne Noten oder E-Mail-Adresse. Rechtsgrundlage: berechtigtes Interesse an einer fehlerfreien App. Löschung nach 90 Tagen.</li>
@@ -53,6 +54,7 @@
     <h2>2. Wofür werden die Daten genutzt?</h2>
     <ul>
         <li>Bereitstellung aller App-Funktionen (Notenverwaltung, Statistiken, Zielnoten-Rechner, Kalender).</li>
+        <li>Anzeige des Stundenplans und – falls du möchtest – Teilen mit deiner Klasse.</li>
         <li>Synchronisation deiner Daten zwischen mehreren Geräten.</li>
         <li>Einladungsprogramm „Freunde einladen“ und kostenlose Premium-Zeiträume.</li>
         <li>Anzeige von Werbung (Unity Ads).</li>
@@ -65,18 +67,29 @@
     <ul>
         <li><strong>Firebase (Google):</strong> Firestore, Authentication, Cloud Functions, Analytics und Crashlytics. Die Daten können auf Servern in den USA verarbeitet werden. Google ist nach dem <a href="https://www.dataprivacyframework.gov/" target="_blank">EU-US Data Privacy Framework</a> zertifiziert. Weitere Informationen: <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase-Datenschutz</a>.</li>
         <li><strong>Unity Ads (Unity Technologies SF):</strong> Für die Einblendung von Werbevideos. Dabei werden Gerätekennungen (Werbe-ID) und IP-Adressen verarbeitet (Standardvertragsklauseln). Weitere Informationen: <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity-Datenschutz</a>.</li>
+        <li><strong>Stundenplan-Anbieter (nur wenn du sie verbindest):</strong> WebUntis (auch Schul-Login/IServ), Indiware/stundenplan24.de, Sdui und Schulmanager Online. An diese übermittelt die App deine Anmeldedaten und deine Stundenplan-Anfrage direkt, um deinen Plan abzurufen. Der jeweilige Anbieter ist dafür eigenständig verantwortlich (siehe Abschnitt 4).</li>
         <li><strong>Apple App Store / Google Play:</strong> Abschluss und Bezahlung des Premium-Abonnements. Wir erhalten keine Zahlungsdaten, nur die Bestätigung des Abos und zusammengefasste Verkaufs- und Downloadzahlen ohne Namen.</li>
     </ul>
     <p><strong>Hinweis:</strong> Deine Noten, Fächer und Einträge werden <strong>nicht</strong> an Dritte weitergegeben.</p>
 
-    <h2>4. Speicherort und Dauer der Speicherung</h2>
+    <h2>4. Stundenplan verbinden und mit der Klasse teilen</h2>
+    <p>Die Stundenplan-Funktion ist freiwillig und nur aktiv, wenn du sie selbst einrichtest.</p>
+    <ul>
+        <li><strong>Verbindung mit einem Anbieter:</strong> Unterstützt werden WebUntis (einschließlich Anmeldung über ein Schulkonto wie IServ), Indiware/stundenplan24.de (VpMobil24), Sdui und Schulmanager Online. Deine Anmeldedaten (Benutzername und Passwort bzw. Schulkonto) werden ausschließlich verschlüsselt auf deinem Gerät gespeichert und ausschließlich direkt an den jeweiligen Anbieter übermittelt, um deinen Stundenplan abzurufen. Wir speichern deine Zugangsdaten zu keinem Zeitpunkt auf unseren Servern und erhalten sie nicht. Der abgerufene Plan wird nur lokal auf deinem Gerät zwischengespeichert. Der jeweilige Anbieter ist für die an ihn übermittelten Daten eigenständig verantwortlich; es gelten dessen Datenschutzbestimmungen (zu finden auf der Website des Anbieters, z. B. untis.com, stundenplan24.de, sdui.de, schulmanager-online.de).</li>
+        <li><strong>Eigener Stundenplan:</strong> Trägst du den Plan selbst ein, wird er wie deine übrigen App-Daten in deinem Konto (Firestore) gespeichert.</li>
+        <li><strong>Mit der Klasse teilen:</strong> Wenn du deinen Stundenplan teilst, legen wir unter einem zufälligen sechsstelligen Code einen Eintrag an. Gespeichert werden Schule und Klasse sowie Fächer, Zeiten und Räume der nächsten zwei Wochen und deine pseudonyme Nutzerkennung als Ersteller. Lehrernamen und Vertretungstexte werden nicht übertragen. Den Eintrag kann nur abrufen, wer den Code bzw. den Einladungslink kennt. Du kannst die Freigabe jederzeit über „Trennen“ beenden; der Eintrag wird dann gelöscht.</li>
+    </ul>
+    <p>Rechtsgrundlage: Einwilligung und Vertragserfüllung (Art. 6 Abs. 1 lit. a und b DSGVO).</p>
+
+    <h2>5. Speicherort und Dauer der Speicherung</h2>
     <ul>
         <li><strong>Lokal (Hive):</strong> Eine Kopie deiner Daten liegt auf deinem Gerät, damit die App auch offline funktioniert.</li>
         <li><strong>Cloud (Firestore):</strong> Bis du dein Konto löschst oder die Daten selbst entfernst. Beim Löschen des Kontos (in der App unter Einstellungen → Konto löschen) werden auch Einladungs- und Premium-Daten automatisch gelöscht.</li>
+        <li><strong>Stundenplan:</strong> Zugangsdaten und zwischengespeicherter Plan bleiben auf dem Gerät, bis du die Verbindung trennst oder die App löschst. Ein geteilter Klasseneintrag bleibt, bis du die Freigabe beendest bzw. dein Konto löschst.</li>
         <li><strong>Firebase Analytics:</strong> spätestens 14 Monate. <strong>Crashlytics:</strong> 90 Tage.</li>
     </ul>
 
-    <h2>5. Deine Rechte</h2>
+    <h2>6. Deine Rechte</h2>
     <p>Du hast jederzeit das Recht auf:</p>
     <ul>
         <li>Auskunft über deine gespeicherten Daten,</li>
@@ -87,16 +100,16 @@
     </ul>
     <p>Kontaktiere uns dazu unter der unten genannten E-Mail-Adresse.</p>
 
-    <h2>6. Datensicherheit</h2>
+    <h2>7. Datensicherheit</h2>
     <p>Die Übertragung deiner Daten zwischen deinem Gerät und der Firebase-Cloud erfolgt ausschließlich über eine verschlüsselte HTTPS-Verbindung. Deine Daten werden auf den Servern von Google mit branchenüblichen Sicherheitsmaßnahmen geschützt.</p>
 
-    <h2>7. Änderungen dieser Datenschutzerklärung</h2>
+    <h2>8. Änderungen dieser Datenschutzerklärung</h2>
     <p>Wir behalten uns vor, diese Datenschutzerklärung bei Änderungen der Datenverarbeitung oder gesetzlicher Anforderungen anzupassen. Die aktuelle Version ist stets auf dieser Seite abrufbar.</p>
 
-    <h2>8. Kontakt</h2>
+    <h2>9. Kontakt</h2>
     <p>Bei Fragen zum Datenschutz erreichst du uns unter:<br />
     <strong>nithroe@gmail.com</strong></p>
 
-    <p class="footer"><em>Stand: 26. November 2026</em></p>
+    <p class="footer"><em>Stand: 25. Dezember 2026</em></p>
 </body>
 </html>
